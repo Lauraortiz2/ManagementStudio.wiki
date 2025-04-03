@@ -132,13 +132,21 @@ Un IDE para ejecutar el proyecto.
 En la pestaña "help" del menú, podemos seleccionar la opción "about" para conocer información adicional de la aplicación.
 
 ## Solución de problemas<a name="id20"></a> ##
-**Problemas al ejecutar la aplicación **
+
+* **Problemas al ejecutar la aplicación**
+
 Si existen problemas al ejecutar la aplicación, asegurar que el IDE está configurado correctamente y que el archivo principal está configurado de forma correcta. 
-**Error de autenticación**
+
+* **Error de autenticación**
+
 Asegurar que se han introducido correctamente tanto el email como la contraseña.
-**Errores de funcionamiento**
+
+* **Errores de funcionamiento**
+
 Si la aplicación tiene algún error durante su ejecución, debes reiniciarla.
-**Soporte adicional**
+
+* **Soporte adicional**
+
 Para soporte adicional puedes ponerte en contacto a través del repositorio Github oficial (véase apartado de instalación).
 
 ## Créditos<a name="id21"></a> ##
